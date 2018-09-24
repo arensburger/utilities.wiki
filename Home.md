@@ -5,7 +5,7 @@
 * **utilities/fasta/fasta2bed.pl** July 2014 takes a fasta file and turns it into a simple bed file
 * **utilities/fasta/format_fasta.pl** Feb 2016 take a fasta file as input and returns the file reformated as desired
 * **utilities/fasta/randomfasta.pl** June 2015 samples random sequences from a fasta formated file
-* ** utilities/fasta/remove_fasta.pl** This script take a fasta file and a list of headers and returns fasta without sequences with headers
+* **utilities/fasta/remove_fasta.pl** This script take a fasta file and a list of headers and returns fasta without sequences with headers
 
 
 
