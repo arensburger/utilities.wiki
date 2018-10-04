@@ -14,7 +14,7 @@
 * **/home/peter/utilities/combine-colums.pl** # takes text files as input assuming the element of each line is refrence, and returns a file with data combined# January 2018 upated to report mutliple data points# July 2017 updated to allow options
 * **/home/peter/utilities/combine-colums-csv.pl** # January 2018 upated to report mutliple data points# July 2017 updated to allow options
 * **/home/peter/utilities/parse_blastxml.pl** # Mon 07 May 2012 02:04:14 PM PDT parses output of blast xml
-# updated Oct 2013 to accept broader range of sam input, still needs lots of workn of U1A10 overlaps
+* **/home/peter/utilities/u1a10-detect.pl** #Takes a SAM file and report location of U1A10 overlaps#updated Oct 2013 to accept broader range of sam input, still needs lots of work
 * **/home/peter/utilities/update_firefox_spellcheck.pl** # Takes a list of dictionary files on the command line (if no files provided prints help)# and outputs to the command line a single dictionary file with the words merged
 * **/home/peter/utilities/count_bam-gtf.pl** # August 2013.  This script takes as input a .bam file and a gtf.  Reports the number of overlaps# makes use of bedtools (must be installed)# Sept 2016. Updated so a size of a bam file can be added and rpkm is calculated# January 2018 Make sure bedtools is installed.  Also, the gff file cannot have spaces in the ID, replace spaces with "-"
 * **/home/peter/utilities/ORF2gff.pl** # August 2017 takes ouput of NCBI progam ORFfinder and returns gff formated file#use strict
@@ -34,6 +34,3 @@
 * **/home/peter/utilities/RepeatMasker/rm-coverage.pl** # take rm .out file and summarizes famillies and classes
 * **/home/peter/utilities/RepeatMasker/rm2gff3.pl** # April 2014 Takes output of RE blast the output
 * **/home/peter/utilities/RepeatMasker/rm2bed.pl** # converts a repeat masker output file to a bed file
-
-
-
