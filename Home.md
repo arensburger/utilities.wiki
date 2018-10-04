@@ -10,5 +10,41 @@
 * **utilities/fasta/randomfasta.pl** June 2015 samples random sequences from a fasta formated file
 * **utilities/fasta/remove_fasta.pl** This script take a fasta file and a list of headers and returns fasta without sequences with headers
 
+* **/home/peter/utilities/countsamhits.pl** #August 2012.  Takes a SAM formated file as input, returns returns number of reads per transcript, but counting only one read per transcript if it maps to multiple locations on the same read
+* **/home/peter/utilities/parse-gtf.pl** ### August 2014. Takes a genome file, a gtf file and extracts the appropriate sequences into a fasta file
+* **/home/peter/utilities/subtract_rpkm.pl** # July 2017 script take a tab delimited text of RPKMs (with first column text) and returns the same# table but subtracting the first column from the values
+* **/home/peter/utilities/featurestable2gff.pl** # January 2018 takes as input a file downloaded from NCBI as a features table <send to> <file> <features table> and returns a simple gff file
+* **/home/peter/utilities/filesize.pl** 
+* **/home/peter/utilities/parse_clustalw_output.pl** ### August 2017. Takes clustalw output and reports stats
+* **/home/peter/utilities/recreate_small_RNA.pl** ### August 2017. Take a small RNA fasta file where the duplicates are identified in the fasta header and creates a new file with unique names for each sequence
+* **/home/peter/utilities/cleanfile.pl** # this script takes a file as input and and output the same file without white spaces# jan 08.  updated to ignore Fasta title lines# March 2013 updated to do more cleaning
+* **/home/peter/utilities/read_number_small_RNA.pl** # June 2017 takes the output file of a small RNA library and reports the number of reads
+* **/home/peter/utilities/split_file.pl** #oct 2010.  Splits a fastq file #Jan 2011.  Keep running out of memory, so modifying it to know how long to make it.#Tue 14 Jun 2011 03:09:06 PM PDT updated so it reports the part names with the original file name#April 2013.  Revesied this to work with fasta and fastq files.  The reason it's not as simple as it could be is because I don't want to load the whole file into memory.  So need to do a lot work around that.
+* **/home/peter/utilities/randomfastq.pl** 
+* **/home/peter/utilities/combine-colums.pl** # January 2018 upated to report mutliple data points# July 2017 updated to allow options
+* **/home/peter/utilities/interuptBlast.pl** 
+* **/home/peter/utilities/combine-colums-csv.pl** # January 2018 upated to report mutliple data points# July 2017 updated to allow options
+* **/home/peter/utilities/parse_blastxml.pl** # Mon 07 May 2012 02:04:14 PM PDT parses output of blast xml
+* **/home/peter/utilities/u1a10-detect.pl** 
+* **/home/peter/utilities/update_firefox_spellcheck.pl** # Takes a list of dictionary files on the command line (if no files provided prints help)# and outputs to the command line a single dictionary file with the words merged
+* **/home/peter/utilities/count_bam-gtf.pl** # August 2013.  This script takes as input a .bam file and a gtf.  Reports the number of overlaps# makes use of bedtools (must be installed)# Sept 2016. Updated so a size of a bam file can be added and rpkm is calculated# January 2018 Make sure bedtools is installed.  Also, the gff file cannot have spaces in the ID, replace spaces with "-"
+* **/home/peter/utilities/ORF2gff.pl** # August 2017 takes ouput of NCBI progam ORFfinder and returns gff formated file#use strict
+* **/home/peter/utilities/compare_fasta.pl** ### compares the headers between two fasta files### assumes file 1 is the reference so looks for headers of file 1 inside of headers for file 2
+* **/home/peter/utilities/convert_blast2tab.pl** 
+* **/home/peter/utilities/split_pair.pl** # May 9, 2012 takes a fastq file with paired reads, checks that names all match and produces two files with the paired reads# Thu 10 May 2012 11:00:06 AM PDT modified to remove the /1 or /2 from the end of the file# July 2012, modified from split_pair.pl to account for input sequences that already have /1 and /2# May 2013, tightened up the script, made it recognize two types of input
+* **/home/peter/utilities/filter_fq_by_fa.pl** # Aug 2015 This script takes as input a fasta file and a fastq file and filters out the fastq by the fasta sequences
+* **/home/peter/utilities/fasta/remove_fasta.pl** # This script take a fasta file and a list of headers and returns fasta without sequences with headers
+* **/home/peter/utilities/fasta/fas2rm.pl** ##### Takes a fasta file as input and returns a repeatmasker formated file to STOUT
+* **/home/peter/utilities/fasta/fasta2bed.pl** 
+* **/home/peter/utilities/fasta/randomfasta.pl** # June 2015 samples random sequences from a fasta formated file
+* **/home/peter/utilities/fasta/format_fasta.pl** # Feb 2016 take a fasta file as input and returns the file reformated as desired
+* **/home/peter/utilities/fasta/cmpalig.pl** # Jan 2014 this script compares two fasta files (such as alignments) using blat # and outputs data using this 
+* **/home/peter/utilities/fasta/checkfile.pl** # This script checks a fasta file for duplicate headers
+* **/home/peter/utilities/gbrowse/gtf2sqlite.pl** # Wed 16 Nov 2011 09:02:23 AM PST Takes either .gff3 or .gtf file as input and coverts it to an sqlite database for use with gbrowse
+* **/home/peter/utilities/gbrowse/split_bambyori.pl** # May 2016 Takes a bam file as input and returns two bam files with strands separated
+* **/home/peter/utilities/RepeatMasker/rm-coverage.pl** # take rm .out file and summarizes famillies and classes
+* **/home/peter/utilities/RepeatMasker/rm2gff3.pl** # April 2014 Takes output of RE blast the output
+* **/home/peter/utilities/RepeatMasker/rm2bed.pl** # converts a repeat masker output file to a bed file
+
 
 
