@@ -1,5 +1,4 @@
 # Description of scripts
-
 * **/home/peter/utilities/countsamhits.pl** #August 2012.  Takes a SAM formated file as input, returns returns number of reads per transcript, but counting only one read per transcript if it maps to multiple locations on the same read# see the README file associated with this called ./utilities/README_countsamhits
 * **/home/peter/utilities/parse-gtf.pl** ### August 2014. Takes a genome file, a gtf file and extracts the appropriate sequences into a fasta file
 * **/home/peter/utilities/subtract_rpkm.pl** # July 2017 script take a tab delimited text of RPKMs (with first column text) and returns the same# table but subtracting the first column from the values
@@ -26,6 +25,7 @@
 * **/home/peter/utilities/filter_fq_by_fa.pl** # Aug 2015 This script takes as input a fasta file and a fastq file and filters out the fastq by the fasta sequences
 * **/home/peter/utilities/fasta/remove_fasta.pl** # This script take a fasta file and a list of headers and returns fasta without sequences with headers
 * **/home/peter/utilities/fasta/fas2rm.pl** ##### Takes a fasta file as input and returns a repeatmasker formated file to STOUT
+* **/home/peter/utilities/fasta/rm_title_spaces_fasta.pl** # Oct 2018 Take a fasta file and replaces spaces in the title with "_"
 * **/home/peter/utilities/fasta/fasta2bed.pl** # July 2014 takes a fasta file and turns it into a simple bed file
 * **/home/peter/utilities/fasta/randomfasta.pl** # June 2015 samples random sequences from a fasta formated file
 * **/home/peter/utilities/fasta/format_fasta.pl** # Feb 2016 take a fasta file as input and returns the file reformated as desired
