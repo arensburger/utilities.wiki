@@ -22,11 +22,15 @@
 * **/home/peter/utilities/ORF2gff.pl** # August 2017 takes ouput of NCBI progam ORFfinder and returns gff formated file#use strict
 * **/home/peter/utilities/compare_fasta.pl** ### compares the headers between two fasta files### assumes file 1 is the reference so looks for headers of file 1 inside of headers for file 2
 * **/home/peter/utilities/convert_blast2tab.pl** #Takes a blast output as text file and coverts it to a tab delimited file
+* **/home/peter/utilities/find_unique_pattern.pl** # Nov 2018 finds a particular pattern in a file an returns# all instances, reporting duplicates only once
 * **/home/peter/utilities/split_pair.pl** # May 9, 2012 takes a fastq file with paired reads, checks that names all match and produces two files with the paired reads# Thu 10 May 2012 11:00:06 AM PDT modified to remove the /1 or /2 from the end of the file# July 2012, modified from split_pair.pl to account for input sequences that already have /1 and /2# May 2013, tightened up the script, made it recognize two types of input
 * **/home/peter/utilities/filter_fq_by_fa.pl** # Aug 2015 This script takes as input a fasta file and a fastq file and filters out the fastq by the fasta sequences
-* **/home/peter/utilities/fasta/remove_fasta.pl** # This script take a fasta file and a list of headers and returns fasta without sequences with headers
+* **/home/peter/utilities/fasta/sort_fasta.pl** # November 2018 Take a fasta file as input and sorts it by header
+* **/home/peter/utilities/fasta/remove_fasta.pl** # This script take a fasta file and a list of headers and returns fasta without sequences with headers# currently set up only to only report match (opposite of standard, edit lines #42 and #48)
+* **/home/peter/utilities/fasta/edit_fasta.pl** # November 2018 Take a fasta file returns the same file with specified edits
 * **/home/peter/utilities/fasta/fas2rm.pl** ##### Takes a fasta file as input and returns a repeatmasker formated file to STOUT
 * **/home/peter/utilities/fasta/rm_title_spaces_fasta.pl** # Oct 2018 Take a fasta file and replaces spaces in the title with "_"
+* **/home/peter/utilities/fasta/match_fasta.pl** # November 2018 Takes two fasta file and returns files with matching headers# designed for nucleotide and associate protein in mind# first sequence ($i1) is the reference for what should be output
 * **/home/peter/utilities/fasta/fasta2bed.pl** # July 2014 takes a fasta file and turns it into a simple bed file
 * **/home/peter/utilities/fasta/randomfasta.pl** # June 2015 samples random sequences from a fasta formated file
 * **/home/peter/utilities/fasta/format_fasta.pl** # Feb 2016 take a fasta file as input and returns the file reformated as desired
