@@ -30,6 +30,7 @@
 * **/home/peter/utilities/fasta/edit_fasta.pl** # November 2018 Take a fasta file returns the same file with specified edits
 * **/home/peter/utilities/fasta/fas2rm.pl** ##### Takes a fasta file as input and returns a repeatmasker formated file to STOUT
 * **/home/peter/utilities/fasta/rm_title_spaces_fasta.pl** # Oct 2018 Take a fasta file and replaces spaces in the title with "_"
+* **/home/peter/utilities/fasta/rename_fasta.pl** # December 2018 changes the names of a fasta file
 * **/home/peter/utilities/fasta/match_fasta.pl** # November 2018 Takes two fasta file and returns files with matching headers# designed for nucleotide and associate protein in mind# first sequence ($i1) is the reference for what should be output
 * **/home/peter/utilities/fasta/fasta2bed.pl** # July 2014 takes a fasta file and turns it into a simple bed file
 * **/home/peter/utilities/fasta/randomfasta.pl** # June 2015 samples random sequences from a fasta formated file
