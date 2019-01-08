@@ -8,6 +8,7 @@
 * **/home/peter/utilities/recreate_small_RNA.pl** ### August 2017. Take a small RNA fasta file where the duplicates are identified in the fasta header and creates a new file with unique names for each sequence
 * **/home/peter/utilities/cleanfile.pl** # this script takes a file as input and and output the same file without white spaces# jan 08.  updated to ignore Fasta title lines# March 2013 updated to do more cleaning
 * **/home/peter/utilities/organize_scripts.pl** #looks though the files specified by a given path and return wiki formated description
+* **/home/peter/utilities/parse_gff.pl** # Jan 2019 Take as gff file as input and processes it
 * **/home/peter/utilities/read_number_small_RNA.pl** # June 2017 takes the output file of a small RNA library and reports the number of reads
 * **/home/peter/utilities/fq2fa.pl** # Oct 2018 convert fastq to fasta format
 * **/home/peter/utilities/split_file.pl** #oct 2010.  Splits a fastq file #Jan 2011.  Keep running out of memory, so modifying it to know how long to make it.#Tue 14 Jun 2011 03:09:06 PM PDT updated so it reports the part names with the original file name#April 2013.  Revesied this to work with fasta and fastq files.  The reason it's not as simple as it could be is because I don't want to load the whole file into memory.  So need to do a lot work around that.
