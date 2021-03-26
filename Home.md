@@ -4,16 +4,20 @@
 * **/home/peter/utilities/prep_with_norm.pl** # August 28, this script take paired file result of "clean_pair.pl" and normalizes the data and gets it ready for trinity
 * **/home/peter/utilities/parse_bam.pl** 
 * **/home/peter/utilities/randomfastq.pl** #Takes two fastq file (one in each direction), shuffles the sequences and returns files with the sequences randomized
+* **/home/peter/utilities/boxplot2.R** # this script creates multiple box plots, however, you have to specify the column names# by hand on either side of the tilde symbol# call this program from command line using# Rscript --vanilla /home/peter/utilities/boxplot2.R <csv file name with headers> <title> <output file name>`;
 * **/home/peter/utilities/filter_fq_by_fa.pl** # Aug 2015 This script takes as input a fasta file and a fastq file and filters out the fastq by the fasta sequences
 * **/home/peter/utilities/compare_fasta.pl** ### compares the headers between two fasta files### assumes file 1 is the reference so looks for headers of file 1 inside of headers for file 2
 * **/home/peter/utilities/fq2fa.pl** # Oct 2018 convert fastq to fasta format
 * **/home/peter/utilities/sam2bed.pl** 
+* **/home/peter/utilities/histogram.R** # call this program from perl or command line using# my $o = `Rscript --vanilla /home/peter/utilities/histogram.R $tmp_fh title axisname temp3.png`;
 * **/home/peter/utilities/featurestable2gff.pl** # January 2018 takes as input a file downloaded from NCBI as a features table <send to> <file> <features table> and returns a simple gff file
+* **/home/peter/utilities/boxplot.R** # call this program from perl or command line using# my $o = `Rscript --vanilla /home/peter/utilities/boxplot.R $tmp_fh title axisname temp3.pdf`;
 * **/home/peter/utilities/ORF2gff.pl** # August 2017 takes ouput of NCBI progam ORFfinder and returns gff formated file#use strict
 * **/home/peter/utilities/filter_fq_by_length.pl** # June 2019, filter fq by length
 * **/home/peter/utilities/parse_embl.pl** # October 2018 Takes a .embl formated file and returns specied sections# I tried using the bioperl Bio::SeqIO but it keeps getting thrown off
 * **/home/peter/utilities/recreate_small_RNA.pl** ### August 2017. Take a small RNA fasta file where the duplicates are identified in the fasta header and creates a new file with unique names for each sequence
 * **/home/peter/utilities/convert_blast2tab.pl** #Takes a blast output as text file and coverts it to a tab delimited file
+* **/home/peter/utilities/ug.sh** # ug = update google -# march 2021 updates from local google folder to permanent one# march 2021 adding functionality that specific folder can be given as#   command line parameter
 * **/home/peter/utilities/cleanfasta.pl** # Feb 2020, Takes a fasta file and reformats it according to the rules set. Improvement on cleanfile.pl.
 * **/home/peter/utilities/parse_blastxml.pl** # Mon 07 May 2012 02:04:14 PM PDT parses output of blast xml
 * **/home/peter/utilities/parse_gff.pl** # Jan 2019 Take as gff file as input and processes it
